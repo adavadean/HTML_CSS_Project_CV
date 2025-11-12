@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <div class="logo"><span class="logo-badge"></span> My Portfolio</div>
+        <nav>
+          <a href="#proiecte">Projects</a>
+          <a href="#despre">About</a>
+          <a href="#contact" class="btn">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero" id="acasa">
+        <h1>
+          Hello! My name is <span class="accent">Adriana-Maria Vădean</span> — a
+          passionate Junior Software Developer focused on building modern,
+          efficient, and user-friendly digital solutions.
+        </h1>
+        <p>
+          Here you can see a selection of my projects, technologies used, and a
+          form to contact me.
+        </p>
+        <div class="cta">
+          <a class="btn" href="#proiecte">See Projects</a>
+          <a class="btn btn-outline" href="#contact">Contact Me</a>
+        </div>
+      </section>
+
+      <section id="proiecte" class="section cards">
+        <article class="card">
+          <img
+            src="https://content.health.harvard.edu/wp-content/uploads/2023/07/b8a1309a-ba53-48c7-bca3-9c36aab2338a.jpg"
+            alt="Hydration Tracker"
+          />
+          <div class="content">
+            <h3>Monitoring a User's Water Consumption</h3>
+            <p>
+              This project focuses on creating a smart hydration tracking system
+              through a mobile application for Android and Wear OS. Using motion
+              sensors such as the accelerometer and gyroscope embedded in
+              smartwatches, the system detects drinking gestures in real time. A
+              machine learning model processes this sensor data and, when a
+              drinking gesture is identified with high confidence, the app
+              prompts the user to input the amount of water consumed. This
+              information is synchronized with the mobile phone, where it is
+              stored, analyzed, and visualized through user-friendly charts and
+              daily or weekly reports. This application also provides
+              personalized reminders based on individual consumption history,
+              helping users maintain consistent hydration throughout the day.
+            </p>
+            <div class="tags">
+              <span>Android</span><span>Wear OS</span><span>Data Layer API</span
+              ><span>TFLite</span>
+            </div>
+            <a
+              href="https://github.com/adavadean/Bachelor-s-Degree-Project"
+              target="_blank"
+              class="link"
+              >🔗 GitHub</a
+            >
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=900&q=60"
+            alt="Food Delivery Management System"
+          />
+          <div class="content">
+            <h3>Food Delivery Management System</h3>
+            <p>
+              This project is a full-featured food delivery application
+              developed in Java. The administrator can import an initial list of
+              menu items from a file, manage the menu by adding, deleting, or
+              modifying products, and even create composite dishes made of
+              existing items. Additionally, the admin can generate analytical
+              reports based on different criteria, such as: Orders placed within
+              a specific time interval Products ordered more than a given number
+              of times Clients who frequently order high-value meals Daily
+              product statistics (number of orders per product) The client can
+              register, log in using their credentials, view the menu, search
+              for items by one or more keywords, and create multi-item orders.
+              Each order automatically generates an invoice containing the
+              ordered products, their individual and total prices, along with
+              the date and time of the transaction. The application demonstrates
+              strong OOP design, use of collections, and solid separation
+              between the admin and client functionalities.
+            </p>
+            <div class="tags">
+              <span>Java</span><span>SpringBoot</span><span>MySQL</span>
+            </div>
+            <a
+              href="https://github.com/adavadean/Food-Delivery-Management-System"
+              target="_blank"
+              class="link"
+              >🔗 GitHub</a
+            >
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="https://media.istockphoto.com/id/1206883697/ro/fotografie/depozit-de-distribu%C8%9Bie.jpg?s=2048x2048&w=is&k=20&c=fPtQYaZJSp1eweAFm3E4ut9gWn-o1li_YMoDSL9dRqU="
+            alt="Warehouse Project"
+          />
+          <div class="content">
+            <h3>Warehouse Management System</h3>
+            <p>
+              This project aimed to implement a warehouse system for managing
+              orders placed by specific clients. The implementation required a
+              database with three main tables: Product, Order, and Client. Each
+              table stores essential details about products, orders, or
+              customers, enabling smooth online order processing. Using a Java
+              database connector, the program retrieves information from the
+              database and performs CRUD operations (add, delete, update) for
+              both products and clients. When an order is placed, the system
+              automatically generates a .txt invoice file containing all order
+              details. This warehouse application promotes modernization through
+              technology and aims to simplify workflow management while being
+              intuitive and easy to use. The project also demonstrates the use
+              of Java reflection to enhance flexibility and efficiency in
+              implementation.
+            </p>
+            <div class="tags">
+              <span>Java</span><span>HTML</span><span>MySQL</span
+              ><span>DAO</span>
+            </div>
+            <a
+              href="https://github.com/adavadean/Warehouse"
+              target="_blank"
+              class="link"
+              >🔗 GitHub</a
+            >
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="https://cdn.prod.website-files.com/65b3e159d25a6097b6ca5815/65b3e15ad25a6097b6ca660c_Different%20EMS%20functions%20for%20different%20industries.svg"
+            alt="Energy Management System Web Application"
+          />
+          <div class="content">
+            <h3>Energy Management System Web Application</h3>
+            <p>
+              This project implements a distributed microservices-based system
+              that integrates multiple services through REST APIs, message
+              queues, and WebSockets to provide a scalable and secure
+              infrastructure. The architecture includes four core services: User
+              Service, responsible for authentication, authorization, and user
+              data management with Spring Security and JWT tokens. Device
+              Service, managing CRUD operations for IoT devices and
+              communicating with other services through Feign clients.
+              Monitoring Service, which tracks real-time energy consumption data
+              from sensors and updates synchronization tables via RabbitMQ to
+              ensure consistent data between databases. Chat Service, enabling
+              two-way communication between users and administrators through
+              WebSockets.
+            </p>
+            <div class="tags">
+              <span>Java</span><span>Spring Boot</span><span>RabbitMQ</span
+              ><span>WebSockets</span><span>JWT</span><span>Microservices</span>
+            </div>
+            <a
+              href="https://github.com/adavadean/Energy-Management-System"
+              target="_blank"
+              class="link"
+              >🔗 GitHub</a
+            >
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="https://online.hbs.edu/Style%20Library/api/resize.aspx?imgpath=/online/PublishingImages/blog/health-care-economics.jpg&w=1200&h=630"
+            alt="Healthcare Management System"
+          />
+          <div class="content">
+            <h3>Healthcare Management System</h3>
+            <p>
+              The Blood Donation Management Application is a web platform
+              designed to optimize and digitize the blood donation process
+              across different medical centers. The system allows donors to
+              schedule blood donation appointments in available centers, track
+              their past donations, and view the blood bank’s current needs.
+              Doctors can post announcements when certain blood types are needed
+              in specific regions, view real-time blood stock levels per group
+              and location, and monitor donation center performance. Admins
+              manage doctor accounts, validate donation centers, and ensure
+              compliance with regulations. Each center is defined by its
+              location, working hours, and available slots. Doctors can record
+              the outcome of each appointment, including collected blood volume
+              and blood type, ensuring transparent data tracking. The app
+              enables real-time updates of the national blood bank inventory and
+              helps coordinate donors and medical staff efficiently.
+            </p>
+            <div class="tags">
+              <span>Java</span><span>Spring Boot</span><span>MySQL</span>
+            </div>
+            <a
+              href="https://github.com/adavadean/Healthcare-Management-System"
+              target="_blank"
+              class="link"
+              >🔗 GitHub</a
+            >
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="https://picsum.photos/seed/patient-form/600/400"
+            alt="License Plate Recognition"
+          />
+          <div class="content">
+            <h3>License Plate Recognition</h3>
+            <p>
+              The License Plate Recognition System is a C++ project developed
+              using OpenCV that automatically detects and highlights car license
+              plates from images. The algorithm performs image preprocessing,
+              grayscale conversion, and morphological filtering (Black-Hat
+              transformation) to isolate bright regions likely containing
+              plates. It then applies Sobel edge detection and contour analysis
+              to identify and highlight the most probable plate region by
+              drawing bounding boxes on the original image. Each step is modular
+              for clarity and scalability. The program allows testing on
+              multiple images and displays real-time visual results. Future
+              improvements include OCR character recognition, character
+              segmentation, and real-time video detection, making it applicable
+              in areas like traffic monitoring, security, and intelligent
+              transportation systems
+            </p>
+            <div class="tags"><span>C++</span><span>OpenCV</span></div>
+            <a
+              href="https://github.com/adavadean/License-plate-recognition"
+              target="_blank"
+              class="link"
+              >🔗 GitHub</a
+            >
+          </div>
+        </article>
+      </section>
+
+      <section id="despre" class="section about">
+        <div class="panel">
+          <h2>About me</h2>
+          <p>
+            I’m a Junior Software Developer passionate about transforming ideas
+            into intuitive, user-focused applications that blend creativity,
+            structure, and technical precision. Driven by curiosity and a desire
+            for continuous growth, I have experience across the full development
+            cycle — from concept and design to integration and optimization.
+          </p>
+          <p>
+            Currently pursuing a Master’s Degree in Software Engineering, I aim
+            to combine academic research with practical software engineering to
+            build intelligent and impactful solutions. Skilled in
+            <strong>React</strong>, <strong>TypeScript</strong>,
+            <strong>Kotlin</strong>, and <strong>Node.js</strong>, I’m
+            comfortable working across both web and mobile environments.
+          </p>
+          <p>
+            Outside of coding, I enjoy reading books, going on concerts or
+            festivals, engaging in creative hobbies — activities that inspire
+            both my problem-solving and design thinking.
+          </p>
+          <p>
+            I believe software development is more than writing code — it’s
+            about creating meaningful experiences and shaping technology that
+            improves everyday life.
+          </p>
+          <div class="skills">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span
+            ><span>React</span><span>Kotlin</span><span>Java</span
+            ><span>Python</span><span>SQL</span><span>Docker</span
+            ><span>Git</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section form-section">
+        <div class="form-container">
+          <div class="panel">
+            <h2>Let's collaborate!</h2>
+            <form id="contactForm">
+              <label for="name">Name</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                placeholder="Example: Ana Popescu"
+                required
+              />
+
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="ana@example.com"
+                required
+              />
+
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Write me a few details..."
+                required
+              ></textarea>
+
+              <button class="btn" type="submit">Send</button>
+            </form>
+          </div>
+
+          <aside class="preview">
+            <h2>Preview</h2>
+            <p><strong>Name:</strong> <span id="pvName">—</span></p>
+            <p><strong>Email:</strong> <span id="pvEmail">—</span></p>
+            <p><strong>Message:</strong> <span id="pvMessage">—</span></p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="resultModal">
+      <h3>Data sent</h3>
+      <p><strong>Name:</strong> <span id="mName"></span></p>
+      <p><strong>Email:</strong> <span id="mEmail"></span></p>
+      <p><strong>Message:</strong> <span id="mMessage"></span></p>
+      <button id="closeModal" class="btn">Close</button>
+    </dialog>
+
+    <footer>
+      <p>© <span id="year"></span> Adriana-Maria Vădean — Personal Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
